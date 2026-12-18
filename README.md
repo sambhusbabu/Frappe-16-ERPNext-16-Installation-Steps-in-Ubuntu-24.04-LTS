@@ -516,7 +516,7 @@ The following points need verification or correction. They have not been silentl
 Your original command is:
 
 ```bash
-bench --site sambhusbabu.com instal-app erpnext
+bench --site sambhusbabu.com install-app erpnext
 ```
 
 The standard Bench command is:
@@ -525,7 +525,7 @@ The standard Bench command is:
 bench --site sambhusbabu.com install-app erpnext
 ```
 
-`instal-app` is missing an `l`. Also, your site creation command uses `erp.sambhusbabu.com`, while the installation command references `sambhusbabu.com`. These site names must match the actual site you created.
+`install-app` is missing an `l`. Also, your site creation command uses `erp.sambhusbabu.com`, while the installation command references `sambhusbabu.com`. These site names must match the actual site you created.
 
 ### 15.2 wkhtmltopdf architecture mismatch
 
